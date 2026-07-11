@@ -1,0 +1,20 @@
+.container {
+    display: flex;
+    gap: 12px;
+}
+
+.link {
+    text-decoration: none;
+    padding: 8px 16px;
+    font-weight: 600;
+    font-size: 20px;
+    color: #475569;
+    border-radius: 6px;
+    transition: all 0.2s ease;
+}
+
+
+.linkActive {
+    background-color: #2563eb;
+    color: #ffffff !important;
+}
